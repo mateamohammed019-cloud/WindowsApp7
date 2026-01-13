@@ -124,6 +124,18 @@
     <Compile Include="FRM\itemsFRM.vb">
       <SubType>Form</SubType>
     </Compile>
+    <Compile Include="FRM\ma.Designer.vb">
+      <DependentUpon>ma.vb</DependentUpon>
+    </Compile>
+    <Compile Include="FRM\ma.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FRM\mad.Designer.vb">
+      <DependentUpon>mad.vb</DependentUpon>
+    </Compile>
+    <Compile Include="FRM\mad.vb">
+      <SubType>Form</SubType>
+    </Compile>
     <Compile Include="FRM\master.Designer.vb">
       <DependentUpon>master.vb</DependentUpon>
     </Compile>
