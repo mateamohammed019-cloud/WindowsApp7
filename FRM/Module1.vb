@@ -72,4 +72,20 @@ Module Module1
             End If
         End Try
     End Sub
+    Public Function Execute_query(StoredName As String, Optional prm() As SqlParameter = Nothing) As DataTable
+        Dim dt As New DataTable()
+        Try
+            Dim cmd As New SqlCommand(StoredName, con)
+            cmd.CommandType = CommandType.StoredProcedure
+            If prm IsNot Nothing Then
+                cmd.Parameters.AddRange(prm)
+            End If
+            Dim da As New SqlDataAdapter(cmd)
+            da.Fill(dt)
+        Catch ex As Exception
+            MsgBox("خطا في تنفيذ الاستعلام: " & ex.Message, MessageBoxButtons.OK, MessageBoxIcon.Error)
+
+        End Try
+        Return dt
+    End Function
 End Module
